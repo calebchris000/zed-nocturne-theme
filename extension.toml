@@ -1,0 +1,7 @@
+id = "nocturne"
+name = "Nocturne"
+version = "0.1.0"
+schema_version = 1
+authors = ["Caleb Nwaizu <calebchris000@gmail.com>"]
+description = "A dark-only theme family with 13 variants and distinct colors for code, brackets, and function names."
+repository = "https://github.com/calebchris000/zed-nocturne-theme"
